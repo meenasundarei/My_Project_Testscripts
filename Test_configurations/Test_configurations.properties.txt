@@ -1,0 +1,6 @@
+Url:http://49.249.28.218:8081/AppServer/Student_Management_System/view/login.php
+Username:t1@gmail.com
+Password:12345
+Url1://49.249.28.218:8081/AppServer/Student_Management_System/view/login.php
+Usrn:admin@gmail.com
+pswd:12345
